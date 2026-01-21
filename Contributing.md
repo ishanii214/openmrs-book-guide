@@ -3,8 +3,7 @@ order: 10
 icon: repo-push
 ---
 !!!warning NOTE
-The guide was written for OpenMRS 1.9 in 2012 and needs to be updated. We would appreciate any help in updating the 
-guide to cover OpenMRS 2.x and OpenMRS 3.x.
+This guide was originally written for OpenMRS 1.9 (2012). Some sections may be outdated and may not fully reflect OpenMRS 2.x and OpenMRS 3.x. Contributions to modernize the content are welcome.
 !!!
 
 The OpenMRS Guide is hosted at [https://github.com/openmrs/openmrs-book-guide](https://github.com/openmrs/openmrs-book-guide). 
